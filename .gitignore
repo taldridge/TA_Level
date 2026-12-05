@@ -1,0 +1,32 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Build outputs (distributed via Releases, not the repo)
+build/
+dist/
+out/
+__pycache__/
+*.pyc
+*.o
+*.elf
+*.hex
+*.bin
+*.apk
+*.aab
+node_modules/
+
+# Local secrets and machine config
+*.env
+*.pem
+*.key
+local.properties
+
+# KiCad working files
+*-backups/
+*.kicad_prl
+fp-info-cache
