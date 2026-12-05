@@ -1,5 +1,5 @@
 # TA_Level
-BLE level for astronomy use with local display
+BLE level for astronomy use.  Offers local display and app connectivity.
 
 ## Phased rollout
 
