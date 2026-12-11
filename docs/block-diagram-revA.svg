@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="792" height="612" viewBox="0 0 792 612">
 <rect x="0" y="0" width="792" height="612" fill="white"/>
 <text x="56.7" y="45.4" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold">TA Astro Mount Leveler  —  Power / Interface Block Diagram  —  Rev A</text>
-<text x="56.7" y="62.4" font-family="Helvetica, Arial, sans-serif" font-size="8.5">Dec 10, 2026: Adafruit 1317 150 mAh cell (JST-PH, PCM)  •  solar README-only, not in hardware  •  LSM303AGR combo sensor  •  UART off P0.06–P0.10</text>
+<text x="56.7" y="62.4" font-family="Helvetica, Arial, sans-serif" font-size="8.5">Dec 10, 2026: solder-type LIR2032 40 mAh cell  •  solar README-only, not in hardware  •  LSM303AGR combo sensor  •  UART off P0.06–P0.10</text>
 <text x="56.7" y="76.5" font-family="Helvetica, Arial, sans-serif" font-size="8" font-style="italic">Review material only — no schematic/board work authorized. Pin numbers are Raytac MDBT42Q-512KV2 datasheet Pin Nos. Rail: Vcc = 3.0 V regulated.</text>
 <rect x="34.0" y="181.1" width="96.4" height="96.4" rx="4" fill="#ffffff" stroke="black" stroke-width="1.2"/>
 <text x="82.2" y="196.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold">USB-C</text>
@@ -15,12 +15,12 @@
 <text x="232.4" y="209.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5">shunt charger +</text>
 <text x="232.4" y="220.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5">protection</text>
 <text x="232.4" y="231.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5">float 4.2 V</text>
-<text x="232.4" y="242.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5">50 mA max, 0.25C</text>
+<text x="232.4" y="242.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5">charge set for 40 mAh</text>
 <rect x="334.5" y="181.1" width="119.1" height="96.4" rx="4" fill="#ffffff" stroke="black" stroke-width="1.2"/>
-<text x="394.0" y="196.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold">LiPo pouch cell</text>
-<text x="394.0" y="209.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5">Adafruit 1317</text>
-<text x="394.0" y="220.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5">150 mAh, 3.8 mm</text>
-<text x="394.0" y="231.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5">JST-PH, PCM</text>
+<text x="394.0" y="196.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold">LiPo coin cell</text>
+<text x="394.0" y="209.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5">LIR2032 solder cell</text>
+<text x="394.0" y="220.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5">40 mAh, 3.2 mm</text>
+<text x="394.0" y="231.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5">solder tabs</text>
 <text x="394.0" y="242.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5">hand-fit, no reflow</text>
 <rect x="498.9" y="181.1" width="96.4" height="96.4" rx="4" fill="#ffffff" stroke="black" stroke-width="1.2"/>
 <text x="547.1" y="196.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold">TPS7A02 LDO</text>
@@ -77,5 +77,5 @@
 <polygon points="708.7,396.6 712.8,403.4 704.5,403.4" fill="black"/>
 <text x="34.0" y="532.6" font-family="Helvetica, Arial, sans-serif" font-size="8">SW1 -&gt; P0.25  -  SWD: TP1/TP2/TP5 (J-Link first flash)</text>
 <text x="34.0" y="555.3" font-family="Helvetica, Arial, sans-serif" font-size="8">Solar harvesting: README-only future architecture — no solar cell, no harvesting chip, no charger input in hardware (Dec 10).</text>
-<text x="34.0" y="578.0" font-family="Helvetica, Arial, sans-serif" font-size="8" font-style="italic">SW1 push-button (P0.25) was the two stubs at the bottom of the original diagram. Ground is the GND net throughout. Cell: Adafruit 1317, 150 mAh.</text>
+<text x="34.0" y="578.0" font-family="Helvetica, Arial, sans-serif" font-size="8" font-style="italic">SW1 push-button (P0.25) was the two stubs at the bottom of the original diagram. Ground is the GND net throughout. Cell: solder-type LIR2032, 40 mAh.</text>
 </svg>
