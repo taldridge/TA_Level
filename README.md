@@ -15,6 +15,11 @@ The QR code printed on the board points at https://taldridge.github.io/TA_Level/
 
 Hardware revision in progress. No releases yet.
 
+## Enhancements (considered, not implemented)
+
+- Separate torch LED with its own switch, powered from the battery (VBATT) — later addition. The LED display ring is not used as a torch.
+- Solar energy harvesting to charge the battery — architecture only, described here; not implemented in hardware.
+
 ## License
 
 MIT — see LICENSE.
