@@ -10,7 +10,7 @@ BLE level for astronomy use.  Offers local display and app connectivity.
 - Resonance measurement — tap-to-wake ring-down capture, waveform over BLE, app-side FFT (smear and damping readouts).
 - Two-board operation — two identical boards cooperate as sensor and remote display over direct BLE connectionless broadcast (no mesh); pairing by holding SW1, address stored in flash.
 - USB-C charging and serial — rechargeable cell charged over USB-C; USB serial for data and programming without a separate TTL adapter.
-- Rechargeable power — 150 mAh LiPo pouch cell, regulated 3.0 V rail. Estimated runtime ~77 days at 10 minutes of display use per day.
+- Rechargeable power — 40 mAh solder-type LIR2032 rechargeable coin cell, regulated 3.0 V rail. Estimated runtime ~20 days at 10 minutes of display use per day.
 - Ruler form — 150 × 40 mm board, 1/2 in tripod-bolt hole, inch (1/8 in) and metric (1 mm) graduations, QR code to this site.
 
 ## Block diagram
@@ -25,7 +25,7 @@ Revision A (Dec 2026). Each block lists its hardware and the software that depen
 
 ### Power — battery, charger, regulator
 
-- Hardware: Adafruit 1317 150 mAh LiPo pouch cell (JST-PH, built-in protection) → LTC4071 shunt charger (4.2 V float, 50 mA) → TPS7A02 LDO, 3.0 V regulated rail (Vcc). USB-C 5 V feeds the charger. Bulk decoupling kept at the rail. The cell is hand-fitted after reflow and never reflowed. No solar input in this revision.
+- Hardware: Solder-type LIR2032 40 mAh rechargeable coin cell (solder tabs, hand-fitted after reflow, never reflowed) → LTC4071 shunt charger (4.2 V float, charge current set for the 40 mAh cell) → TPS7A02 LDO, 3.0 V regulated rail (Vcc). USB-C 5 V feeds the charger. Bulk decoupling kept at the rail. Cell protection approach under verification. No solar input in this revision.
 - Software: no firmware control of charging (hardware-only). Optional battery-voltage ADC (P0.05) and VBUS sensing (P0.13) for charge-state reporting and serial-port gating.
 
 ### Controller — nRF52832 module (Raytac MDBT42Q-512KV2)
