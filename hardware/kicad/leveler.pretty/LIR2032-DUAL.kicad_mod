@@ -1,0 +1,205 @@
+(footprint "LIR2032-DUAL"
+  (version 20221018)
+  (generator "kicad")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (property "Reference" "LIR2032-DUAL"
+    (at 0 -12.0 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "3f248192-c1fd-4fdc-99cd-34c08417bdc7"))
+  (property "Value" ""
+    (at 0 13.8 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "7f013a7e-d852-45b6-abf0-b92504219ec4"))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "34df6b35-f3ac-45bc-bf5d-085f4e843773"))
+  (property "Description" "DUAL footprint: MPD BK-912-G-TR holder OR factory-tabbed LIR2032. Tab pads NOT drawn: no dimensioned tab drawing for a specific tabbed LIR2032 variant was obtainable; tab area reserved only (courtyard/silk to +-14.5mm). LIR2032 3.6V nominal, 4.2V float, 3.2V disconnect. Cell hand-fitted AFTER reflow, never reflowed; verify polarity with a meter. LIR2032 ONLY - DO NOT FIT CR2032. Holder geometry from MPD BK-912-G-TR Rev B / project BK-912 file (pads 2.79x5.08 at 21.97 pitch, D17.78 NEG pad), renumbered 1,2->1 and 3->2 for the 2-pin symbol. Shared D20x3.2mm cell keep-out."
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "7f29f7a0-0984-4e20-8ffc-adf3ff147ec2"))
+  (fp_line
+    (start -11.43 -7.62)
+    (end 11.43 -7.62)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "6ed7b898-87b9-4344-8a8a-7fb088bfbf02"))
+  (fp_line
+    (start 11.43 -7.62)
+    (end 11.43 7.62)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "23a43c35-975c-47de-b315-dbf8629eab5a"))
+  (fp_line
+    (start 11.43 7.62)
+    (end -11.43 7.62)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "a24922fa-e70f-472b-83f9-d4d725417e42"))
+  (fp_line
+    (start -11.43 7.62)
+    (end -11.43 -7.62)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "9e3c2e02-e854-4cee-821b-4902dcf38314"))
+  (fp_line
+    (start -14.5 -8.6)
+    (end 14.5 -8.6)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "f2b83c68-7553-48ef-8684-ee9e1a8bd29f"))
+  (fp_line
+    (start 14.5 -8.6)
+    (end 14.5 8.6)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "8181e6b3-bd90-4b9f-bd32-42b0d1f918c8"))
+  (fp_line
+    (start 14.5 8.6)
+    (end -14.5 8.6)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "f96a81f1-7b80-418c-8013-5f555c653835"))
+  (fp_line
+    (start -14.5 8.6)
+    (end -14.5 -8.6)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "79a93376-1845-4c35-b90d-85b74c422357"))
+  (fp_circle
+    (center 0 0)
+    (end 10 0)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (fill (type none))
+    (layer "F.SilkS")
+    (uuid "856b7aef-1312-41a2-850c-a678735f9c4b"))
+  (fp_line
+    (start -14.5 -10.6)
+    (end 14.5 -10.6)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "93e7abdd-fdff-428c-b376-afeb50bf2a45"))
+  (fp_line
+    (start 14.5 -10.6)
+    (end 14.5 10.6)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "f6f9031c-c343-443f-b8b2-bd09ddf1d116"))
+  (fp_line
+    (start 14.5 10.6)
+    (end -14.5 10.6)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "e6180fd4-f77d-4c8e-b04d-03ef489339f2"))
+  (fp_line
+    (start -14.5 10.6)
+    (end -14.5 -10.6)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "001eae38-e010-4ed0-b5f3-bccf5d0dd38c"))
+  (pad "1" smd rect
+    (at -10.985 0)
+    (size 2.79 5.08)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "1eae509d-46da-4066-b01e-1733970db6c2"))
+  (pad "1" smd rect
+    (at 10.985 0)
+    (size 2.79 5.08)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "9d80968b-bada-433f-8f48-48f6e9e82548"))
+  (pad "2" smd circle
+    (at 0 0)
+    (size 17.78 17.78)
+    (layers "F.Cu" "F.Mask")
+    (thermal_bridge_angle 45)
+    (uuid "f99458a1-4a26-40fe-aa84-1cd6ee8394ac"))
+  (fp_text user "+"
+    (at -10.985 -4.9 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1.0 1.0)
+        (thickness 0.15)))
+    (uuid "5ccbc298-1794-4c9a-a09c-8823d3b9519b"))
+  (fp_text user "+"
+    (at 10.985 -4.9 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1.0 1.0)
+        (thickness 0.15)))
+    (uuid "82de02f9-2f2c-4719-9987-74800ac68906"))
+  (fp_text user "TAB AREA RESERVED"
+    (at 0 -8.15 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 0.7 0.7)
+        (thickness 0.15)))
+    (uuid "1f74fa38-2a42-48f4-8cde-8b8f37ad2e20"))
+  (fp_text user "- NEG (CENTRE PAD)"
+    (at 0 8.15 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 0.7 0.7)
+        (thickness 0.15)))
+    (uuid "b72aa103-3eb4-48cb-b6e7-b8cafa8c4a09"))
+  (fp_text user "LIR2032 ONLY - DO NOT FIT CR2032"
+    (at 0 12 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 0.9 0.9)
+        (thickness 0.15)))
+    (uuid "cfee955d-b0cc-414b-adae-9199258f3e0e"))
+)

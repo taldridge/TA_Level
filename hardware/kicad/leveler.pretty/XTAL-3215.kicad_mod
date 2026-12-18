@@ -1,0 +1,97 @@
+(footprint "XTAL-3215"
+  (version 20221018)
+  (generator "kicad")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (property "Reference" "XTAL-3215"
+    (at 0 -1.524 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "9669660a-6c6d-4f88-b80b-f9dc57a9e2d3"))
+  (property "Value" ""
+    (at 0 1.524 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "8161fa1a-1283-499b-b4a6-87a5ee7d3d32"))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "fd0291f8-659d-4062-86ef-5b950d25ee78"))
+  (property "Description" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "f72e270b-666c-4cc2-98e9-e4e85bfea740"))
+  (fp_line
+    (start -1.6 0.75)
+    (end 1.6 0.75)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "c010c0e9-5984-4d84-b744-e680a7b067aa"))
+  (fp_line
+    (start 1.6 0.75)
+    (end 1.6 -0.75)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "d5b44961-a08e-4511-9191-57ddd654c9a8"))
+  (fp_line
+    (start 1.6 -0.75)
+    (end -1.6 -0.75)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "001ea8aa-757a-47bf-830a-f27f861eccb6"))
+  (fp_line
+    (start -1.6 -0.75)
+    (end -1.6 0.75)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "1f9865cf-63a6-4df6-b8a6-083754d6a4f5"))
+  (pad "1" smd rect
+    (at -1.1 0)
+    (size 1 1.3)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "071e9c18-5b19-4e39-804b-8480547889b6"))
+  (pad "2" smd rect
+    (at 1.1 0)
+    (size 1 1.3)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "adcc9e05-8c23-4bc3-ab23-dbb38a1fd2c1"))
+  (model "${KIPRJMOD}/3dshapes/XTAL-3215.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

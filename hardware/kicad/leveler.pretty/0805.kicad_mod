@@ -1,0 +1,97 @@
+(footprint "0805"
+  (version 20221018)
+  (generator "kicad")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (property "Reference" "0805"
+    (at 0 -1.524 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "ec2ebc61-e958-4aa1-8947-a54c23c1738c"))
+  (property "Value" ""
+    (at 0 1.524 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "76184b8e-d00f-49fe-b8f9-5e9c83e33c66"))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "945788b2-161e-433c-962f-cb45f73739d0"))
+  (property "Description" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "0ad30938-e1d1-4281-95d5-54ee7447284e"))
+  (fp_line
+    (start -1 0.625)
+    (end 1 0.625)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "26523db5-2987-482b-8ade-5fd44da76e98"))
+  (fp_line
+    (start 1 0.625)
+    (end 1 -0.625)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "8a86dfbc-1c73-4e48-b7c3-712b8dd13e86"))
+  (fp_line
+    (start 1 -0.625)
+    (end -1 -0.625)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "160e1d87-4188-4580-a8b0-648702d3077b"))
+  (fp_line
+    (start -1 -0.625)
+    (end -1 0.625)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "0eafb922-af96-49c8-872f-4bc372a5b769"))
+  (pad "1" smd rect
+    (at -0.95 0)
+    (size 1.1 1.3)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "08aca1cd-2dcd-42bb-8b39-02cdd48b6ff3"))
+  (pad "2" smd rect
+    (at 0.95 0)
+    (size 1.1 1.3)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "5c650864-a516-414c-b760-69e135c745b1"))
+  (model "${KIPRJMOD}/3dshapes/0805.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

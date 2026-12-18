@@ -1,0 +1,47 @@
+(footprint "NPTH-2.7"
+  (version 20221018)
+  (generator "kicad")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (property "Reference" "NPTH-2.7"
+    (at 0 0 0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "beaafe9e-f97f-40c7-abd4-2c377c9aec8d")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Value" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "28fd0785-243e-4b51-b11d-96c7c875d97c")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "48a61af6-bf1b-4d5e-867f-103c36ff82a0")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (property "Description" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "468931ad-6e94-44e0-8ec1-a3cd342d41da")
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15))))
+  (pad "" np_thru_hole circle
+    (at 0 0)
+    (size 2.7 2.7)
+    (drill 2.7)
+    (layers)
+    (uuid "fc4ef358-f873-4eef-af3e-a4dfd59fe876")))

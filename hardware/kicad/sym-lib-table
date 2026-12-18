@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "leveler") (type "KiCad") (uri "${KIPRJMOD}/leveler_module.kicad_sym") (options "") (descr "Project-local symbols"))
+)

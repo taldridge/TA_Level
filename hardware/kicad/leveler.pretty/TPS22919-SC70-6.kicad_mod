@@ -1,0 +1,150 @@
+(footprint "TPS22919-SC70-6"
+  (version 20221018)
+  (generator "kicad")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (property "Reference" "TPS22919-SC70-6"
+    (at 0 -1.524 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "881c45f6-d2d9-44bc-9cbe-a9d7ace3fda0"))
+  (property "Value" ""
+    (at 0 1.524 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "87c01007-762f-4d47-9700-f0bb27879629"))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "a1ae9500-1fbd-4a50-b5d5-36081d508860"))
+  (property "Description" "TI TPS22919DCKR, SC-70-6 (DCK0006A), 0.65mm pitch. Pads 0.9x0.4mm on 2.20mm row centres per TI DCK example land pattern (INA181 datasheet land-pattern figure, read from rendered page via secondary source - see lib-build-report). Body outline nominal 2.0x1.3mm."
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "9f9fb66e-8b00-405f-aa99-3260b6b3928d"))
+  (fp_line
+    (start -0.8 -0.65)
+    (end 1 -0.65)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "bd13252f-dd1c-42d8-89ab-efdef1b899ec"))
+  (fp_line
+    (start 1 -0.65)
+    (end 1 0.65)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "00e0915a-7322-4206-9225-101785a5bbea"))
+  (fp_line
+    (start 1 0.65)
+    (end -1 0.65)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "39a713a8-76c0-4290-a040-9f78330c40c2"))
+  (fp_line
+    (start -1 0.65)
+    (end -1 -0.45)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "e90ebda8-ab28-44e2-8fd7-cc4cd4c110c7"))
+  (fp_line
+    (start -1 -0.45)
+    (end -0.8 -0.65)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "be569f23-0122-4d98-ba70-2485d5da6816"))
+  (fp_line
+    (start -1.7 -1.15)
+    (end 1.7 -1.15)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "359fce46-ff39-46dc-abbc-271d57b18e5d"))
+  (fp_line
+    (start 1.7 -1.15)
+    (end 1.7 1.15)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "ad513c64-c0be-4133-9aa0-b9296343128c"))
+  (fp_line
+    (start 1.7 1.15)
+    (end -1.7 1.15)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "9a9b4189-e2a9-41eb-a01c-0c2eba39a89c"))
+  (fp_line
+    (start -1.7 1.15)
+    (end -1.7 -1.15)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "2a0c0e73-6cc8-424a-b08b-80ceb67f29ac"))
+  (pad "1" smd rect
+    (at -1.1 -0.65)
+    (size 0.9 0.4)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "4c435b02-4994-406c-b457-59372a7d72cb"))
+  (pad "2" smd rect
+    (at -1.1 0)
+    (size 0.9 0.4)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "fa534d96-f6b9-4f23-9cef-785567339f55"))
+  (pad "3" smd rect
+    (at -1.1 0.65)
+    (size 0.9 0.4)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "b1ccf67f-8023-4b8a-ae97-2974a6a31b5a"))
+  (pad "4" smd rect
+    (at 1.1 0.65)
+    (size 0.9 0.4)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "7ade1f52-0b45-45b3-bc82-899d19d22497"))
+  (pad "5" smd rect
+    (at 1.1 0)
+    (size 0.9 0.4)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "b1ff6ba3-ef68-4e93-98c6-dcc27132d17c"))
+  (pad "6" smd rect
+    (at 1.1 -0.65)
+    (size 0.9 0.4)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "3e03edde-a48c-40e1-b854-16799624246c"))
+)

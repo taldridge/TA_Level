@@ -1,0 +1,307 @@
+(footprint "GT-USB-7010ASV"
+	(version 20221018)
+	(generator "kicad")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "GT-USB-7010ASV"
+		(at 3.65 -5.5 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 0.762 1.27)
+				(thickness 0.15))
+			(justify left bottom))
+		(uuid "4fce150a-e5e3-4bc0-b51d-d4ff95eeca62"))
+	(property "Value" ""
+		(at 3.65 5.5 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.762 1.27)
+				(thickness 0.15))
+			(justify left bottom))
+		(uuid "18c9f60a-23e8-4aa8-9edb-c09007cf3cd4"))
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+			hide
+		(effects
+			(font
+				(size 0.762 1.27)
+				(thickness 0.15))
+			(justify left bottom))
+		(uuid "41ad551c-428a-4143-a9d8-a67933702ff9"))
+	(property "Description" "G-Switch GT-USB-7010ASV USB Type-C 16P receptacle, horizontal SMT short edition, CH=1.68 L=7.35mm, black plastic, Ni shell. Land pattern per G-Switch drawing Rev A0 2023-02-04 (measured visually from vendor PDF): 12 SMD pads 0.50 pitch (GND pads 0.60 wide, signal 0.30), pads shortened to 0.85 and shifted 0.16 toward toe for 0.1524mm clearance to VBUS holes; 2x D0.65 holes at 5.78 centres take VBUS pairs A4+B9 / B4+A9 (all VBUS, shared holes per drawing labels); 4x shell slots 0.60 wide (front 2.10 / rear 1.80). Drawing note Thickness 0.80MM = design PCB thickness for through legs/pegs; on 1.6mm board legs/pegs end blind in plated holes/slots. Pin A1 = south end (+Y). SBU1/SBU2 pads present, NC."
+		(at 0 0 0)
+		(layer "F.Fab")
+			hide
+		(effects
+			(font
+				(size 0.762 1.27)
+				(thickness 0.15))
+			(justify left bottom))
+		(uuid "f419e8f5-14ec-4b4f-a07c-56cb315e8d0e"))
+	(fp_line
+		(start -0.02 4.17)
+		(end 7.18 4.17)
+		(stroke
+			(width 0.1524)
+			(type default))
+		(layer "F.SilkS")
+		(uuid "cd6ca0e2-4296-4628-8ee0-bee620887616"))
+	(fp_line
+		(start -0.02 -4.17)
+		(end 7.18 -4.17)
+		(stroke
+			(width 0.1524)
+			(type default))
+		(layer "F.SilkS")
+		(uuid "beb6686b-a89d-4423-a97a-d230abed5c10"))
+	(fp_line
+		(start 7.18 -4.17)
+		(end 7.18 4.17)
+		(stroke
+			(width 0.1524)
+			(type default))
+		(layer "F.SilkS")
+		(uuid "d18d4dfd-7719-4915-9f47-95f88fdfb339"))
+	(fp_line
+		(start 2.0 4.3)
+		(end 2.25 4.55)
+		(stroke
+			(width 0.1524)
+			(type default))
+		(layer "F.SilkS")
+		(uuid "f293830b-5e29-4e2a-a986-1470c9732e70"))
+	(fp_line
+		(start 2.25 4.55)
+		(end 2.0 4.8)
+		(stroke
+			(width 0.1524)
+			(type default))
+		(layer "F.SilkS")
+		(uuid "1675ad94-9067-48b9-89b8-c5612f0fcb94"))
+	(fp_line
+		(start 2.0 4.8)
+		(end 1.75 4.55)
+		(stroke
+			(width 0.1524)
+			(type default))
+		(layer "F.SilkS")
+		(uuid "91a5d314-eaf6-470c-99ef-4446716069e7"))
+	(fp_line
+		(start 1.75 4.55)
+		(end 2.0 4.3)
+		(stroke
+			(width 0.1524)
+			(type default))
+		(layer "F.SilkS")
+		(uuid "c3dd9d96-5e83-4a91-a4c9-c50b645d525e"))
+	(fp_text user "A1"
+		(at 2.0 5.3 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15))
+		)
+		(uuid "cbe2a302-7f88-4933-b637-f39fd182c3fc"))
+	(fp_line
+		(start -0.02 4.17)
+		(end 7.18 4.17)
+		(stroke
+			(width 0.1524)
+			(type default))
+		(layer "F.Fab")
+		(uuid "9f002aa0-8973-4cad-a14c-5f281c3cddcf"))
+	(fp_line
+		(start 7.33 4.17)
+		(end 7.18 -4.17)
+		(stroke
+			(width 0.1524)
+			(type default))
+		(layer "F.Fab")
+		(uuid "c61fb1eb-f2e6-4d54-b5e3-a2991b4e4fdd"))
+	(fp_line
+		(start 7.18 -4.17)
+		(end -0.02 -4.17)
+		(stroke
+			(width 0.1524)
+			(type default))
+		(layer "F.Fab")
+		(uuid "5ba0abf6-aed6-480e-80f3-935b0ba89bfe"))
+	(fp_line
+		(start -0.02 -4.17)
+		(end -0.02 4.17)
+		(stroke
+			(width 0.1524)
+			(type default))
+		(layer "F.Fab")
+		(uuid "13449034-51b9-4c35-b53e-f35700c382bd"))
+	(fp_line
+		(start 0 -4.42)
+		(end 7.33 -4.42)
+		(stroke
+			(width 0.05)
+			(type default))
+		(layer "F.CrtYd")
+		(uuid "21f02e76-cb90-439b-9200-80891628987c"))
+	(fp_line
+		(start 7.33 -4.42)
+		(end 7.33 4.42)
+		(stroke
+			(width 0.05)
+			(type default))
+		(layer "F.CrtYd")
+		(uuid "4c0c6f87-c6b4-4655-8b84-fe6571db373e"))
+	(fp_line
+		(start 7.33 4.42)
+		(end 0 4.42)
+		(stroke
+			(width 0.05)
+			(type default))
+		(layer "F.CrtYd")
+		(uuid "7aa1f6a3-5954-471c-893e-3d609a969216"))
+	(fp_line
+		(start 0 4.42)
+		(end 0 -4.42)
+		(stroke
+			(width 0.05)
+			(type default))
+		(layer "F.CrtYd")
+		(uuid "4024994c-6fc5-4030-842e-b2b2e1fd83cc"))
+	(pad "A1" smd rect
+		(at -0.16 3.2)
+		(size 0.85 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "05ccd964-851e-454d-84b1-9f7be0d8a321"))
+	(pad "B12" smd rect
+		(at -0.16 2.4)
+		(size 0.85 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "9ddd5ec1-75b8-4550-b267-5f66994b96a4"))
+	(pad "B8" smd rect
+		(at -0.16 1.75)
+		(size 0.85 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "7b386868-f9c9-45d4-8b1f-242bbbae1313"))
+	(pad "A5" smd rect
+		(at -0.16 1.25)
+		(size 0.85 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "0dc76b24-9d7a-44a7-a757-2c1b1e9b3a99"))
+	(pad "B7" smd rect
+		(at -0.16 0.75)
+		(size 0.85 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "10c3e7a0-8141-485f-a62e-9477c36b12ba"))
+	(pad "A6" smd rect
+		(at -0.16 0.25)
+		(size 0.85 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "7a262381-cc9e-4634-924c-7c0f03abd61a"))
+	(pad "A7" smd rect
+		(at -0.16 -0.25)
+		(size 0.85 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "4c4e08b4-c500-488d-a1da-163fd8d3f350"))
+	(pad "B6" smd rect
+		(at -0.16 -0.75)
+		(size 0.85 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "995a9d00-e14b-45b5-ba27-1d7f6d4e798e"))
+	(pad "A8" smd rect
+		(at -0.16 -1.25)
+		(size 0.85 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "3e10fb31-8607-4244-afd7-28e20fac8156"))
+	(pad "B5" smd rect
+		(at -0.16 -1.75)
+		(size 0.85 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "28cd457a-b9b2-4f2b-b125-c79dcce58923"))
+	(pad "B1" smd rect
+		(at -0.16 -2.4)
+		(size 0.85 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "45033da3-a755-45ce-aeb8-3b567868f71f"))
+	(pad "A12" smd rect
+		(at -0.16 -3.2)
+		(size 0.85 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "d49bf485-dcce-4935-94eb-f6b547156c5b"))
+	(pad "A4" thru_hole circle
+		(at 1.075 2.89)
+		(size 1.15 1.15)
+		(drill 0.65)
+		(layers "*.Cu" "*.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "db8eb5a8-9605-4f7b-a558-21a019956a40"))
+	(pad "B9" smd circle
+		(at 1.075 2.89)
+		(size 1.15 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "f606d826-2a6e-4cde-a92a-7c972ecc6aee"))
+	(pad "B4" thru_hole circle
+		(at 1.075 -2.89)
+		(size 1.15 1.15)
+		(drill 0.65)
+		(layers "*.Cu" "*.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "0cfde9e0-7d70-4079-82a3-12626cf78dd3"))
+	(pad "A9" smd circle
+		(at 1.075 -2.89)
+		(size 1.15 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "63af3a9c-cd54-4834-950d-dc8a08d37ba0"))
+	(pad "SH" thru_hole oval
+		(at 0.575 4.32)
+		(size 2.1 1.0)
+		(drill oval 1.7 0.6)
+		(layers "*.Cu" "*.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "137c7edc-c449-449d-873b-fcb1ff27dadd"))
+	(pad "SH" thru_hole oval
+		(at 0.575 -4.32)
+		(size 2.1 1.0)
+		(drill oval 1.7 0.6)
+		(layers "*.Cu" "*.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "ad205c85-deda-42ea-9154-3e613d081ccd"))
+	(pad "SH" thru_hole oval
+		(at 4.755 4.32)
+		(size 1.8 1.0)
+		(drill oval 1.4 0.6)
+		(layers "*.Cu" "*.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "2504c57e-6695-4bc0-b04f-528efe1dc226"))
+	(pad "SH" thru_hole oval
+		(at 4.755 -4.32)
+		(size 1.8 1.0)
+		(drill oval 1.4 0.6)
+		(layers "*.Cu" "*.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "5c538976-c964-4059-9412-ea7723a40074"))
+	(model "${KIPRJMOD}/3dshapes/GT-USB-7010ASV.step"
+		(offset
+			(xyz 0 0 0))
+		(scale
+			(xyz 1 1 1))
+		(rotate
+			(xyz 0 0 0))
+	)
+)

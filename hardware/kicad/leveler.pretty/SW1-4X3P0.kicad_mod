@@ -1,0 +1,109 @@
+(footprint "SW1-4X3P0"
+  (version 20221018)
+  (generator "kicad")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (property "Reference" "SW1-4X3P0"
+    (at 0 -1.524 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "5bca91cf-f7e7-4236-8cef-504814994d4c"))
+  (property "Value" ""
+    (at 0 1.524 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "38d89b6f-0f8e-4874-ad6f-4f4e8846ec0c"))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "a403a4fd-546e-4ae0-b32f-60c10c63ad36"))
+  (property "Description" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "2d22133e-24ee-4cef-8f68-b0d64d91ccb9"))
+  (fp_line
+    (start -2 1.5)
+    (end 2 1.5)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "d04f7e78-fe3a-4a7c-a79e-7c1c03b5915a"))
+  (fp_line
+    (start 2 1.5)
+    (end 2 -1.5)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "ff77bcf9-1051-4d01-968f-a83326c44827"))
+  (fp_line
+    (start 2 -1.5)
+    (end -2 -1.5)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "52fc55ca-887c-4143-9d0f-5ce36084d113"))
+  (fp_line
+    (start -2 -1.5)
+    (end -2 1.5)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "717a7617-95f9-4096-b92b-689cf05788b4"))
+  (pad "1" smd rect
+    (at -1.6 -1.05)
+    (size 0.8 1.2)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "511cf96a-2eb3-4f1e-8d63-b37d8bef9501"))
+  (pad "2" smd rect
+    (at -1.6 1.05)
+    (size 0.8 1.2)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "42e89f3f-d2a9-4012-8b22-1dd3d2394906"))
+  (pad "3" smd rect
+    (at 1.6 -1.05)
+    (size 0.8 1.2)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "19140ea8-c707-4a88-8802-dd86de0b8d16"))
+  (pad "4" smd rect
+    (at 1.6 1.05)
+    (size 0.8 1.2)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "f77a18d6-2083-4ad4-9154-21d93bf2c4be"))
+  (model "${KIPRJMOD}/3dshapes/SW1-4X3P0.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

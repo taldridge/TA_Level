@@ -1,0 +1,86 @@
+(footprint "1206"
+  (version 20221018)
+  (generator "kicad")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (property "Reference" "1206"
+    (at 0 -1.524 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "8adfc751-64b4-4fcb-bd69-b99e5e55f9e2"))
+  (property "Value" ""
+    (at 0 1.524 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "2da048bb-83c7-43d3-bf62-8fa82b15e902"))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "83399026-7f33-4107-9371-e30f024d6850"))
+  (property "Description" "Standard 1206 (3216) two-pad land. Pads 1.00 x 1.60 mm at x = +-1.50 mm, 2.00 mm gap, 4.00 mm overall - Bourns MF-NSMF Series datasheet Rev. I, Recommended Pad Layout (1.0 / 1.6 / 2.0). Body outline 3.20 x 1.60 mm nominal (MF-NSMF005/60X-2: A 3.00-3.40, B 1.40-1.80). 60X-variant drawing not separately verified - verify against the MF-NSMF005/60X-2 drawing before order. Used by F1 (PTC) and R3 (RIN, fit 0.5 W)."
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "5aaae89f-d644-4017-84d7-ba7237281be8"))
+  (fp_line
+    (start -1.6 0.8)
+    (end 1.6 0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "273bc666-e7af-42d4-8db2-e9441e7c97bc"))
+  (fp_line
+    (start 1.6 0.8)
+    (end 1.6 -0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "3c5505e9-08d1-4aac-944f-13dc52142649"))
+  (fp_line
+    (start 1.6 -0.8)
+    (end -1.6 -0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "b5d283c5-5ea9-4791-851a-96333ff3f929"))
+  (fp_line
+    (start -1.6 -0.8)
+    (end -1.6 0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "ea0d63d5-4a8c-488a-8b01-4b51beb5c311"))
+  (pad "1" smd rect
+    (at -1.5 0)
+    (size 1 1.6)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "e99252b9-6d50-463a-8329-f4dd19ae2abc"))
+  (pad "2" smd rect
+    (at 1.5 0)
+    (size 1 1.6)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "0ac3eabb-b20d-407b-a6c5-060c2141f837"))
+)

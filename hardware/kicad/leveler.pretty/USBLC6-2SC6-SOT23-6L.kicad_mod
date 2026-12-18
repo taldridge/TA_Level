@@ -1,0 +1,150 @@
+(footprint "USBLC6-2SC6-SOT23-6L"
+  (version 20221018)
+  (generator "kicad")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (property "Reference" "USBLC6-2SC6-SOT23-6L"
+    (at 0 -1.524 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "b87f7bea-4810-441e-83aa-c748f6cb7ecb"))
+  (property "Value" ""
+    (at 0 1.524 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "9cff8526-3b5a-4b77-ba04-8503bca37c6a"))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "64913f60-9091-4ccd-b8fe-649baa8407c2"))
+  (property "Description" "ST USBLC6-2SC6, SOT23-6L. Pads 1.20x0.60mm, row centres +-1.15mm (2.30mm), pitch 0.95mm per DS4260 Rev 7 Fig.19 footprint recommendations (numbers recovered from text extraction; assignment closed by arithmetic: 2.30-1.20=1.10 inner gap, 2.30+1.20=3.50 outer span). Body D 2.8-3.05mm, E 1.5-1.75mm (Table 3)."
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "7ac62936-bb3f-4baa-9c07-c720d13b6dae"))
+  (fp_line
+    (start -1.2 -0.8)
+    (end 1.45 -0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "72832c89-8a2e-4df6-8af9-e0eb1422e5ea"))
+  (fp_line
+    (start 1.45 -0.8)
+    (end 1.45 0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "c0444c1c-1972-4de3-b04b-b2a3efabceef"))
+  (fp_line
+    (start 1.45 0.8)
+    (end -1.45 0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "2a79291d-4866-48fe-8814-c91dc5e7af8d"))
+  (fp_line
+    (start -1.45 0.8)
+    (end -1.45 -0.55)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "ae16851b-eeac-42ec-b0a8-955c99da17e4"))
+  (fp_line
+    (start -1.45 -0.55)
+    (end -1.2 -0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "1f58817c-ba72-4f59-8721-1e287d251764"))
+  (fp_line
+    (start -1.9 -1.5)
+    (end 1.9 -1.5)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "fc568ba3-9122-4ba7-9bca-f74b554c2960"))
+  (fp_line
+    (start 1.9 -1.5)
+    (end 1.9 1.5)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "14604f92-ee8c-402b-be44-7dd57f2c2efd"))
+  (fp_line
+    (start 1.9 1.5)
+    (end -1.9 1.5)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "c372f672-0f65-4f68-b4a3-addf531b3753"))
+  (fp_line
+    (start -1.9 1.5)
+    (end -1.9 -1.5)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "b88380ad-366a-401a-b15a-2392d1f3a0d7"))
+  (pad "1" smd rect
+    (at -1.15 -0.95)
+    (size 1.2 0.6)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "fec908e5-10d2-4d12-b9a5-244c01475ac0"))
+  (pad "2" smd rect
+    (at -1.15 0)
+    (size 1.2 0.6)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "76000af6-4bf2-4724-99c3-548c2f199514"))
+  (pad "3" smd rect
+    (at -1.15 0.95)
+    (size 1.2 0.6)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "d124160f-4d8d-4c3a-bcfa-1dd85c45b2fe"))
+  (pad "4" smd rect
+    (at 1.15 0.95)
+    (size 1.2 0.6)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "c21e4f69-7ca9-48e6-bc13-fe5164f6bb46"))
+  (pad "5" smd rect
+    (at 1.15 0)
+    (size 1.2 0.6)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "a135a27d-e2cf-4ed1-bf7c-71410bed9f4a"))
+  (pad "6" smd rect
+    (at 1.15 -0.95)
+    (size 1.2 0.6)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "8707954f-ec73-4296-be89-6dcf6fd04636"))
+)

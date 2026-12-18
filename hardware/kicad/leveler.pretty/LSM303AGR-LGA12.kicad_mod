@@ -1,0 +1,186 @@
+(footprint "LSM303AGR-LGA12"
+  (version 20221018)
+  (generator "kicad")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (property "Reference" "LSM303AGR-LGA12"
+    (at 0 -1.524 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "3daf1b50-0136-4424-bdef-bfeba6f18065"))
+  (property "Value" ""
+    (at 0 1.524 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "93920f99-e64d-41eb-839e-3be2737d3260"))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "0ab0fd04-d677-47b7-9e62-961c2bfc3a9c"))
+  (property "Description" "ST LSM303AGR, LGA-12 2x2x1mm. Lands 0.375x0.35mm per TN0018 (terminal 0.275x0.25mm + 0.1mm). TN0018 keep-out: NO structures on top metal under the sensor; NO vias or traces below the footprint; connecting traces symmetric; screw holes >2mm from sensor. Pin-1 chamfer nominal (undimensioned in Fig.17)."
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "59f4ce84-cf08-410a-a210-4407d30ae2c2"))
+  (fp_line
+    (start -0.8 -1)
+    (end 1 -1)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "5e4aa6ea-c50e-4ab0-a1aa-d9ebbb118176"))
+  (fp_line
+    (start 1 -1)
+    (end 1 1)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "07a60f8b-1c65-4814-83f9-db89642824b5"))
+  (fp_line
+    (start 1 1)
+    (end -1 1)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "371aaf62-2631-4a24-9e1d-6048fda80cfd"))
+  (fp_line
+    (start -1 1)
+    (end -1 -0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "53370aec-b70b-4410-af77-64fc688aa1ac"))
+  (fp_line
+    (start -1 -0.8)
+    (end -0.8 -1)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "40bb0151-9609-47fc-a4d6-01f112431dff"))
+  (fp_line
+    (start -1.1 -1.1)
+    (end 1.1 -1.1)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "3e7d9439-dbbf-47cc-85fc-fd3e78c27074"))
+  (fp_line
+    (start 1.1 -1.1)
+    (end 1.1 1.1)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "667f5de0-3d07-4d74-bbe7-e6ec74deff3c"))
+  (fp_line
+    (start 1.1 1.1)
+    (end -1.1 1.1)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "43bff473-5bb4-4ce4-adf1-f2d3b853c1e1"))
+  (fp_line
+    (start -1.1 1.1)
+    (end -1.1 -1.1)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "6f4cbe5c-0609-48a5-8677-c2710cb52c0f"))
+  (pad "1" smd rect
+    (at -0.75 -0.75)
+    (size 0.375 0.35)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "873eb81f-594e-40c7-bbed-3c9054c02b18"))
+  (pad "2" smd rect
+    (at -0.75 -0.25)
+    (size 0.375 0.35)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "30ce48e3-a26f-431a-a765-6ed7eff69274"))
+  (pad "3" smd rect
+    (at -0.75 0.25)
+    (size 0.375 0.35)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "afd468cd-3a76-4f59-8b39-3e3aafbfe2b0"))
+  (pad "4" smd rect
+    (at -0.75 0.75)
+    (size 0.375 0.35)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "8deb6e0a-30d3-44b1-b8e8-c744b9ff4c0f"))
+  (pad "5" smd rect
+    (at -0.25 0.75)
+    (size 0.375 0.35)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "0960c1e4-ddfb-454b-af62-7dc7ff8e3a24"))
+  (pad "6" smd rect
+    (at 0.25 0.75)
+    (size 0.375 0.35)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "1e5c6183-2b66-4811-8908-71df49d81e67"))
+  (pad "7" smd rect
+    (at 0.75 0.75)
+    (size 0.375 0.35)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "7abe81db-e232-46a8-8289-a920e6c9569a"))
+  (pad "8" smd rect
+    (at 0.75 0.25)
+    (size 0.375 0.35)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "dbe8a999-261c-4c6d-818e-a48338e37444"))
+  (pad "9" smd rect
+    (at 0.75 -0.25)
+    (size 0.375 0.35)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "f3a3bf96-0226-4ba3-a7eb-aa65b5193e76"))
+  (pad "10" smd rect
+    (at 0.75 -0.75)
+    (size 0.375 0.35)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "4b57cf6c-9a73-4c73-8fa4-b81dac113ce9"))
+  (pad "11" smd rect
+    (at 0.25 -0.75)
+    (size 0.375 0.35)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "a70b76cb-c7d8-418d-a099-a5f79a515df3"))
+  (pad "12" smd rect
+    (at -0.25 -0.75)
+    (size 0.375 0.35)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "e9827c8d-9603-456a-8938-593a370ad0eb"))
+)

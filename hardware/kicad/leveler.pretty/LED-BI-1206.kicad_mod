@@ -1,0 +1,105 @@
+(footprint "LED-BI-1206"
+  (version 20221018)
+  (generator "kicad")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (property "Reference" "LED-BI-1206"
+    (at 0 -1.524 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "a418c5a1-75d7-413e-b905-427429545d4d"))
+  (property "Value" ""
+    (at 0 1.524 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "e20034bd-789e-4d1c-a3da-328983926640"))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "03b2a0bc-b12c-48d8-a616-53a7cf986d7b"))
+  (property "Description" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "a88cbb2b-10ad-4617-aff0-c29f3f8988ad"))
+  (fp_line
+    (start -1.6 0.8)
+    (end 1.6 0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "85391519-12cf-4287-9269-fb06d45d2d25"))
+  (fp_line
+    (start 1.6 0.8)
+    (end 1.6 -0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "478f54f3-60d5-4e21-a569-21a7c3ea391a"))
+  (fp_line
+    (start 1.6 -0.8)
+    (end -1.6 -0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "f963aa69-3e1f-4407-9ddb-5f91325fec15"))
+  (fp_line
+    (start -1.6 -0.8)
+    (end -1.6 0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "7a9e5af3-0471-46ff-b402-bec4a9e89da1"))
+  (fp_line
+    (start 1.35 0.6)
+    (end 1.35 -0.6)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "d716ca3f-481b-429a-b470-b7d627872564"))
+  (pad "1" smd rect
+    (at -1.875 0)
+    (size 1.75 1.5)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "537eb4bf-bf5b-4d00-b055-8fcf5d413b1e"))
+  (pad "2" smd rect
+    (at 1.875 0)
+    (size 1.75 1.5)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "4ccc7bcd-75d2-4823-8f27-8210d87d9952"))
+  (model "${KIPRJMOD}/3dshapes/LED-BI-1206.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

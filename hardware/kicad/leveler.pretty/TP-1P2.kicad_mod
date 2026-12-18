@@ -1,0 +1,91 @@
+(footprint "TP-1P2"
+  (version 20221018)
+  (generator "kicad")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (property "Reference" "TP-1P2"
+    (at 0 -1.524 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "86ccb498-34c2-46a7-9e38-0bf9cfb3ebba"))
+  (property "Value" ""
+    (at 0 1.524 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "6fe21bbd-f0b2-492f-b95f-a1cbd92d402c"))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "4590cf1b-9bd7-46ad-8060-ab96d19a33d8"))
+  (property "Description" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "14900ede-8ec0-42f3-b963-16158cb83160"))
+  (fp_line
+    (start -0.6 0.6)
+    (end 0.6 0.6)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "b9a5f211-97d9-4f5a-bc9b-af442de7f943"))
+  (fp_line
+    (start 0.6 0.6)
+    (end 0.6 -0.6)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "9f30fc3a-fc62-49b1-aa36-fa9ac3141abb"))
+  (fp_line
+    (start 0.6 -0.6)
+    (end -0.6 -0.6)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "4552831a-c891-4532-a578-446fe6497ef3"))
+  (fp_line
+    (start -0.6 -0.6)
+    (end -0.6 0.6)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "8051c3a5-0fb9-4146-9d56-62ea64a1d7f8"))
+  (pad "1" smd rect
+    (at 0 0)
+    (size 1.2 1.2)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "efa11ec9-918b-49ec-acb7-317ed6d0a98d"))
+  (model "${KIPRJMOD}/3dshapes/TP-1P2.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

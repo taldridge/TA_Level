@@ -1,0 +1,132 @@
+(footprint "BSS138-SOT23"
+  (version 20221018)
+  (generator "kicad")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (property "Reference" "BSS138-SOT23"
+    (at 0 -1.524 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "279993c9-edc7-4a51-9f83-1a9ab6c53b4a"))
+  (property "Value" ""
+    (at 0 1.524 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.762 1.27)
+        (thickness 0.15))
+      (justify left bottom))
+    (uuid "f112c539-72b5-4e09-87d6-fec4f626c56c"))
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "49fca529-7c9d-4c7d-8062-c8ba9a85e106"))
+  (property "Description" "BSS138, SOT-23 (TO-236AB) 2.90x1.30mm body, 0.95mm pitch. Pads 0.9x0.8mm on 2.00mm column centres per Diodes Inc BSS138 datasheet DS30144 Rev.21-2 Suggested Pad Layout (C=2.0, X=0.8, X1=1.35, Y=0.9, Y1=2.9). Pin 1=Gate top-left, 2=Source bottom-left, 3=Drain right, top view. Verify pin 1 against part marking K38 at first assembly."
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (effects
+      (font
+        (size 1.27 1.27)
+        (thickness 0.15)))
+    (uuid "d019bdba-d60c-4175-92b4-879865f6ce00"))
+  (fp_line
+    (start -1.2 -0.8)
+    (end 1.45 -0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "bcb8f8e0-d2f7-4ef6-a173-78fcef2c7c23"))
+  (fp_line
+    (start 1.45 -0.8)
+    (end 1.45 0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "3cb0cd39-d85f-4629-9308-ce898b9c659d"))
+  (fp_line
+    (start 1.45 0.8)
+    (end -1.45 0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "85f29d0c-947d-4c30-9345-1549a7a3b35b"))
+  (fp_line
+    (start -1.45 0.8)
+    (end -1.45 -0.55)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "aa96a197-32b4-4fbc-ad06-8f6f23394acf"))
+  (fp_line
+    (start -1.45 -0.55)
+    (end -1.2 -0.8)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.SilkS")
+    (uuid "2f671417-2922-4680-8b17-8b1b87cd53cb"))
+  (fp_line
+    (start -2 -1.5)
+    (end 2 -1.5)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "6c26bbce-4333-44fc-a1f5-8624b79cafff"))
+  (fp_line
+    (start 2 -1.5)
+    (end 2 1.5)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "a14783dc-08cb-4166-82e2-cc199d505f96"))
+  (fp_line
+    (start 2 1.5)
+    (end -2 1.5)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "dac25e88-1efa-41a0-b262-210ddf872f92"))
+  (fp_line
+    (start -2 1.5)
+    (end -2 -1.5)
+    (stroke
+      (width 0.1524)
+      (type default))
+    (layer "F.CrtYd")
+    (uuid "c41e8a02-6d3f-4b9e-9c12-5f8a0d3e7b21"))
+  (pad "1" smd rect
+    (at -1 -0.95)
+    (size 0.9 0.8)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "20f33e09-f573-4e9f-a8f1-de9bfbd1947f"))
+  (pad "2" smd rect
+    (at -1 0.95)
+    (size 0.9 0.8)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "5b518b93-1785-48bb-a309-7d5c94f3120e"))
+  (pad "3" smd rect
+    (at 1 0)
+    (size 0.9 0.8)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (thermal_bridge_angle 45)
+    (uuid "fcfff255-25dc-425b-988e-56dcc093cd49"))
+)
